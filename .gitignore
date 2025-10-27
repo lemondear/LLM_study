@@ -1,0 +1,5 @@
+.venv
+.kiro
+.env
+/database/database
+.vscode
